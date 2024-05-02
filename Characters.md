@@ -91,10 +91,10 @@ Little is known of Shmebulock, they have never openly talked about their past an
 
 ***
 
-#Other Characters
-##Gundren Rockseeker
-##Sildar Hallwinter
-##Klarg the bugbear
-##Yeemik the goblin
+# Other Characters
+## Gundren Rockseeker
+## Sildar Hallwinter
+## Klarg the bugbear
+## Yeemik the goblin
 
 
