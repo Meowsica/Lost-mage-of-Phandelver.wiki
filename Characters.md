@@ -65,7 +65,7 @@ From a young age, Max was always curious about intertwining machines with magic.
 * Speed: 25
 ***
 
-## The Artificer: Shmebulock
+# The Artificer: Shmebulock
 Little is known of Shmebulock, they have never openly talked about their past and prefers to use magical mechanisms to solve the problem at hand and progress forward with the adventure.
 ## Details
 * Class: Artificer
