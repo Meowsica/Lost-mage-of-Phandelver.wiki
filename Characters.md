@@ -7,7 +7,7 @@
 ## The Sorcerer: Maximillion Goosberry
 > From a young age, Max was always curious about intertwining machines with magic. Being of dragon blood, sorcery came easy to him and he used these gifts to make gizmos like his Mushroom-mobile™ and only that. Despite him not being able to make anything else with magic He's well Gnome in the tinkerer's association for bragging about his Mushroom-Mobile™. Due to his lack of respect for rules, he's had his fair share of stays in Gnome-prison. He's spent time for petty theft, drinking in public and Gnome invasion. Despite this he's been called upon by Gnome Perth to defend against the constant onslaught of spiders invading it.
 
-### The Artificer: Shmebulock
+## The Artificer: Shmebulock
 > Little is known of Shmebulock, they have never openly talked about their past and prefers to use magical mechanisms to solve the problem at hand and progress forward with the adventure.
 
 
