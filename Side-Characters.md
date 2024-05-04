@@ -8,7 +8,7 @@ Owns a trading post called [Barthen's Provisions](https://github.com/Meowsica/Lo
 Member of the 'Order of the Gauntlet'
 
 # Linene Graywind
-Runs a trading post from her home
+Runs a trading post from her [home ](https://github.com/Meowsica/Lost-mage-of-Phandelver/wiki/Locations#linenes-home)
 
 # Halia Thornton
 Member of the 'Zhentarim'
