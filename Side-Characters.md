@@ -2,7 +2,7 @@
 Innkeeper of the 'Stonehill Inn' in Phandalin
 
 # Elmar Barthen
-Owns a trading post called 'Barthens Provisions' in Phandalin
+Owns a trading post called [Barthen's Provisions](https://github.com/Meowsica/Lost-mage-of-Phandelver/wiki/Locations#barthens-provisions) in Phandalin
 
 # Daran Edermath
 Member of the 'Order of the Gauntlet'
