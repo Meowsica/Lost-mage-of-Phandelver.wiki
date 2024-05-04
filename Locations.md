@@ -3,6 +3,7 @@
 A coastal city west of the [Neverwinter Woods](https://github.com/Meowsica/Lost-mage-of-Phandelver/wiki/Locations#neverwinter-woods)
 
 # Phandalin
+A town just off the [Triboar Trail] and north of the Sword Mountains
 ### Barthens Provisions
 A trading post run by [Elmar Barthen](https://github.com/Meowsica/Lost-mage-of-Phandelver/wiki/Side-Characters#elmar-barthen)
 ### Stonehill Inn
