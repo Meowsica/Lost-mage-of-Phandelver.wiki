@@ -1,6 +1,6 @@
 # Settlements
 ## Neverwinter
-A coastal city west of the 'Neverwinter Wood'
+A coastal city west of the [Neverwinter Woods](https://github.com/Meowsica/Lost-mage-of-Phandelver/wiki/Locations#neverwinter-woods)
 
 # Phandalin
 ### Barthens Provisions
