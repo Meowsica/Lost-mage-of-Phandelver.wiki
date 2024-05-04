@@ -1,5 +1,5 @@
 # Toblen Stonehill
-Innkeeper of the 'Stonehill Inn' in Phandalin
+Innkeeper of the [Stonehill Inn](https://github.com/Meowsica/Lost-mage-of-Phandelver/wiki/Locations#stonehill-inn) in Phandalin
 
 # Elmar Barthen
 Owns a trading post called [Barthen's Provisions](https://github.com/Meowsica/Lost-mage-of-Phandelver/wiki/Locations#barthens-provisions) in Phandalin
