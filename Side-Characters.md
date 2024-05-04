@@ -1,0 +1,26 @@
+# Toblen Stonehill
+Innkeeper of the 'Stonehill Inn' in Phandalin
+
+# Elmar Barthen
+Owns a trading post called 'Barthens Provisions' in Phandalin
+
+# Daran Edermath
+Member of the 'Order of the Gauntlet'
+
+# Linene Graywind
+Runs a trading post from her home
+
+# Halia Thornton
+Member of the 'Zhentarim'
+
+# Qelline Alderleaf
+Helpful halfling farmer with a son named 'Carp'
+
+# Sister Garaele
+Elf cleric of 'Tymora' and Harper agent
+
+# Harbin Wester
+Townmaster of Phandalin
+
+# Sildar Hallwinter
+Member of the Lords' Alliance was rescued by the party from a gob of goblins from 'Cragmaw Hideout'
